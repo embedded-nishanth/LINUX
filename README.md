@@ -1,0 +1,2 @@
+# LINUX
+learning linux basics
