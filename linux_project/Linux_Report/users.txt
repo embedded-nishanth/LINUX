@@ -1,0 +1,149 @@
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
+dhcpcd:x:996:996:DHCP Client Daemon:/usr/lib/dhcpcd:/bin/false
+messagebus:x:995:995:System Message Bus:/nonexistent:/usr/sbin/nologin
+syslog:x:100:101::/nonexistent:/usr/sbin/nologin
+systemd-resolve:x:989:989:systemd Resolver:/:/usr/sbin/nologin
+_chrony:x:988:988:Chrony Daemon:/var/lib/chrony:/usr/sbin/nologin
+tss:x:987:987:tss user for tpm2:/:/usr/sbin/nologin
+uuidd:x:101:105::/run/uuidd:/usr/sbin/nologin
+systemd-oom:x:986:986:systemd Userspace OOM Killer:/:/usr/sbin/nologin
+whoopsie:x:102:108::/nonexistent:/bin/false
+dnsmasq:x:999:65534:dnsmasq:/var/lib/misc:/usr/sbin/nologin
+avahi:x:103:109:Avahi mDNS daemon:/run/avahi-daemon:/usr/sbin/nologin
+nm-openvpn:x:984:984:NetworkManager OpenVPN:/var/lib/openvpn/chroot:/usr/sbin/nologin
+tcpdump:x:983:983:tcpdump:/nonexistent:/usr/sbin/nologin
+sssd:x:104:110:SSSD system user:/var/lib/sss:/usr/sbin/nologin
+speech-dispatcher:x:105:29:Speech Dispatcher:/run/speech-dispatcher:/bin/false
+usbmux:x:106:46:usbmux daemon:/var/lib/usbmux:/usr/sbin/nologin
+cups-pk-helper:x:107:111:user for cups-pk-helper service:/nonexistent:/usr/sbin/nologin
+fwupd-refresh:x:982:982:Firmware update daemon:/var/lib/fwupd:/usr/sbin/nologin
+saned:x:108:112::/var/lib/saned:/usr/sbin/nologin
+geoclue:x:109:113::/var/lib/geoclue:/usr/sbin/nologin
+cups-browsed:x:110:111::/nonexistent:/usr/sbin/nologin
+pipewire:x:981:981:system user for pipewire:/nonexistent:/usr/sbin/nologin
+hplip:x:111:7:HPLIP system user:/run/hplip:/bin/false
+gnome-remote-desktop:x:980:980:GNOME Remote Desktop:/var/lib/gnome-remote-desktop:/usr/sbin/nologin
+polkitd:x:979:979:User for polkitd:/:/usr/sbin/nologin
+rtkit:x:978:978:RealtimeKit:/proc:/usr/sbin/nologin
+colord:x:977:977:colord colour management daemon:/var/lib/colord:/usr/sbin/nologin
+gdm:x:975:975:Gnome Display Manager:/var/lib/gdm3:/bin/false
+nishanth:x:1000:1000:nishanth:/home/nishanth:/bin/bash
+nvidia-persistenced:x:112:115:NVIDIA Persistence Daemon:/nonexistent:/usr/sbin/nologin
+dev01:x:1001:1001::/home/dev01:/bin/bash
+dev02:x:1002:1001::/home/dev02:/bin/bash
+dev03:x:1003:1001::/home/dev03:/bin/bash
+dev04:x:1004:1001::/home/dev04:/bin/bash
+dev05:x:1005:1001::/home/dev05:/bin/bash
+dev06:x:1006:1001::/home/dev06:/bin/bash
+dev07:x:1007:1001::/home/dev07:/bin/bash
+dev08:x:1008:1001::/home/dev08:/bin/bash
+dev09:x:1009:1001::/home/dev09:/bin/bash
+dev10:x:1010:1001::/home/dev10:/bin/bash
+test01:x:1011:1002::/home/test01:/bin/bash
+test02:x:1012:1002::/home/test02:/bin/bash
+test03:x:1013:1002::/home/test03:/bin/bash
+test04:x:1014:1002::/home/test04:/bin/bash
+test05:x:1015:1002::/home/test05:/bin/bash
+test06:x:1016:1002::/home/test06:/bin/bash
+test07:x:1017:1002::/home/test07:/bin/bash
+test08:x:1018:1002::/home/test08:/bin/bash
+test09:x:1019:1002::/home/test09:/bin/bash
+test10:x:1020:1002::/home/test10:/bin/bash
+ops01:x:1021:1003::/home/ops01:/bin/bash
+ops02:x:1022:1003::/home/ops02:/bin/bash
+ops03:x:1023:1003::/home/ops03:/bin/bash
+ops04:x:1024:1003::/home/ops04:/bin/bash
+ops05:x:1025:1003::/home/ops05:/bin/bash
+ops06:x:1026:1003::/home/ops06:/bin/bash
+ops07:x:1027:1003::/home/ops07:/bin/bash
+ops08:x:1028:1003::/home/ops08:/bin/bash
+ops09:x:1029:1003::/home/ops09:/bin/bash
+ops10:x:1030:1003::/home/ops10:/bin/bash
+sup01:x:1031:1004::/home/sup01:/bin/bash
+sup02:x:1032:1004::/home/sup02:/bin/bash
+sup03:x:1033:1004::/home/sup03:/bin/bash
+sup04:x:1034:1004::/home/sup04:/bin/bash
+sup05:x:1035:1004::/home/sup05:/bin/bash
+sup06:x:1036:1004::/home/sup06:/bin/bash
+sup07:x:1037:1004::/home/sup07:/bin/bash
+sup08:x:1038:1004::/home/sup08:/bin/bash
+sup09:x:1039:1004::/home/sup09:/bin/bash
+sup10:x:1040:1004::/home/sup10:/bin/bash
+hr01:x:1041:1005::/home/hr01:/bin/bash
+hr02:x:1042:1005::/home/hr02:/bin/bash
+hr03:x:1043:1005::/home/hr03:/bin/bash
+hr04:x:1044:1005::/home/hr04:/bin/bash
+hr05:x:1045:1005::/home/hr05:/bin/bash
+hr06:x:1046:1005::/home/hr06:/bin/bash
+hr07:x:1047:1005::/home/hr07:/bin/bash
+hr08:x:1048:1005::/home/hr08:/bin/bash
+hr09:x:1049:1005::/home/hr09:/bin/bash
+hr10:x:1050:1005::/home/hr10:/bin/bash
+fin01:x:1051:1006::/home/fin01:/bin/bash
+fin02:x:1052:1006::/home/fin02:/bin/bash
+fin03:x:1053:1006::/home/fin03:/bin/bash
+fin04:x:1054:1006::/home/fin04:/bin/bash
+fin05:x:1055:1006::/home/fin05:/bin/bash
+fin06:x:1056:1006::/home/fin06:/bin/bash
+fin07:x:1057:1006::/home/fin07:/bin/bash
+fin08:x:1058:1006::/home/fin08:/bin/bash
+fin09:x:1059:1006::/home/fin09:/bin/bash
+fin10:x:1060:1006::/home/fin10:/bin/bash
+sales01:x:1061:1007::/home/sales01:/bin/bash
+sales02:x:1062:1007::/home/sales02:/bin/bash
+sales03:x:1063:1007::/home/sales03:/bin/bash
+sales04:x:1064:1007::/home/sales04:/bin/bash
+sales05:x:1065:1007::/home/sales05:/bin/bash
+sales06:x:1066:1007::/home/sales06:/bin/bash
+sales07:x:1067:1007::/home/sales07:/bin/bash
+sales08:x:1068:1007::/home/sales08:/bin/bash
+sales09:x:1069:1007::/home/sales09:/bin/bash
+sales10:x:1070:1007::/home/sales10:/bin/bash
+mkt01:x:1071:1008::/home/mkt01:/bin/bash
+mkt02:x:1072:1008::/home/mkt02:/bin/bash
+mkt03:x:1073:1008::/home/mkt03:/bin/bash
+mkt04:x:1074:1008::/home/mkt04:/bin/bash
+mkt05:x:1075:1008::/home/mkt05:/bin/bash
+mkt06:x:1076:1008::/home/mkt06:/bin/bash
+mkt07:x:1077:1008::/home/mkt07:/bin/bash
+mkt08:x:1078:1008::/home/mkt08:/bin/bash
+mkt09:x:1079:1008::/home/mkt09:/bin/bash
+mkt10:x:1080:1008::/home/mkt10:/bin/bash
+des01:x:1081:1009::/home/des01:/bin/bash
+des02:x:1082:1009::/home/des02:/bin/bash
+des03:x:1083:1009::/home/des03:/bin/bash
+des04:x:1084:1009::/home/des04:/bin/bash
+des05:x:1085:1009::/home/des05:/bin/bash
+des06:x:1086:1009::/home/des06:/bin/bash
+des07:x:1087:1009::/home/des07:/bin/bash
+des08:x:1088:1009::/home/des08:/bin/bash
+des09:x:1089:1009::/home/des09:/bin/bash
+des10:x:1090:1009::/home/des10:/bin/bash
+ana01:x:1091:1010::/home/ana01:/bin/bash
+ana02:x:1092:1010::/home/ana02:/bin/bash
+ana03:x:1093:1010::/home/ana03:/bin/bash
+ana04:x:1094:1010::/home/ana04:/bin/bash
+ana05:x:1095:1010::/home/ana05:/bin/bash
+ana06:x:1096:1010::/home/ana06:/bin/bash
+ana07:x:1097:1010::/home/ana07:/bin/bash
+ana08:x:1098:1010::/home/ana08:/bin/bash
+ana09:x:1099:1010::/home/ana09:/bin/bash
+ana10:x:1100:1010::/home/ana10:/bin/bash
